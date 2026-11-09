@@ -255,7 +255,7 @@ use std::time::Duration;
 
 // Client-side protocol version; identical to what the daemon was built with,
 // since both come from the same crate build.
-const TEST_CLIENT_VERSION: &str = env!("GIT_DESCRIBE");
+const TEST_CLIENT_VERSION: &str = env!("BUILD_VERSION");
 
 /// Kills the spawned daemon when it goes out of scope so a failed assertion
 /// never leaks a background process.

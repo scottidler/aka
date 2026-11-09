@@ -14,7 +14,7 @@ use aka_lib::{
 };
 
 // Version constant for compatibility checking
-const CLI_VERSION: &str = env!("GIT_DESCRIBE");
+const CLI_VERSION: &str = env!("BUILD_VERSION");
 
 // Health status constants
 const CACHE_FALLBACK: i32 = 5; // config broken, serving from last-valid cache
@@ -131,7 +131,7 @@ fn check_daemon_process_simple() -> bool {
 
 #[derive(Parser, Debug)]
 #[command(name = "aka", about = "[a]lso [k]nown [a]s: an aliasing program")]
-#[command(version = env!("GIT_DESCRIBE"))]
+#[command(version = env!("BUILD_VERSION"))]
 #[command(author = "Scott A. Idler <scott.a.idler@gmail.com>")]
 #[command(arg_required_else_help = true)]
 #[command(after_help = get_after_help())]

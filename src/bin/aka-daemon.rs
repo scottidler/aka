@@ -20,7 +20,7 @@ use aka_lib::{
 };
 
 // Version constant for compatibility checking
-const DAEMON_VERSION: &str = env!("GIT_DESCRIBE");
+const DAEMON_VERSION: &str = env!("BUILD_VERSION");
 
 // Read/write timeout on an accepted client stream. The accept loop is serial,
 // so a client that connects and never sends a newline must not stall the whole
